@@ -674,6 +674,8 @@ body.theme-clear .credit{color:#CBD9E7}
 .automation-hud .r3::after{content:"";position:absolute;top:-4px;left:50%;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:#FFE6B0;box-shadow:0 0 16px rgba(255,230,176,.9),0 0 26px rgba(255,211,110,.35)}
 .robot-rays{animation-duration:28s}
 
+body.theme-clear .slide[data-i="12"] .dtable .model-meta{display:block;font-size:14px;font-weight:500;letter-spacing:0;text-transform:none;color:#D4E1EE;line-height:1.35;margin-top:3px}
+
 /* Make the full-name regression column labels larger */
 body.theme-clear .slide[data-i="12"] .dtable th small{font-size:13.5px!important;line-height:1.25;color:#C8D8EA}
 
@@ -950,7 +952,7 @@ body.theme-clear .ticker .track span:nth-child(n+7){display:inline !important}
   <div class="grid g2" style="margin-top:12px;gap:26px">
     <div>
       <table class="cmp dtable regfull" style="font-size:13.5px">
-        <tr><th colspan="6" style="text-align:left">Model 1 · capability and task structure<br><span style="font-size:10px;font-weight:500;letter-spacing:0;text-transform:none;color:#AFC2D6">n = 20 · R² = .784 · F(5, 14) = 10.18</span></th></tr>
+        <tr><th colspan="6" style="text-align:left">Model 1 · capability and task structure<br><span class="model-meta">20 economies · R² = 0.784 · F = 10.18</span></th></tr>
         <tr><th>Predictor</th><th class="num">B<small>unstandardised coefficient</small></th><th class="num">SE<small>standard error</small></th><th class="num">t<small>t statistic</small></th><th class="num">p<small>p value</small></th><th>CI<small>95% confidence interval</small></th></tr>
         <tr><td>ln GDP per capita</td><td class="num keyval">1.305</td><td class="num">0.389</td><td class="num">3.35</td><td class="num">0.005</td><td>[0.470, 2.141]</td></tr>
         <tr><td>R&amp;D intensity (% GDP)</td><td class="num keyval">0.190</td><td class="num">0.096</td><td class="num">1.98</td><td class="num">0.067</td><td>[−0.015, 0.395]</td></tr>
@@ -962,7 +964,7 @@ body.theme-clear .ticker .track span:nth-child(n+7){display:inline !important}
     </div>
     <div>
       <table class="cmp dtable regfull" style="font-size:13.5px">
-        <tr><th colspan="6" style="text-align:left">Model 2 · adding labour cost<br><span style="font-size:10px;font-weight:500;letter-spacing:0;text-transform:none;color:#AFC2D6">n = 20 · R² = .832 · F(4, 15) = 18.51</span></th></tr>
+        <tr><th colspan="6" style="text-align:left">Model 2 · adding labour cost<br><span class="model-meta">20 economies · R² = 0.832 · F = 18.51</span></th></tr>
         <tr><th>Predictor</th><th class="num">B<small>unstandardised coefficient</small></th><th class="num">SE<small>standard error</small></th><th class="num">t<small>t statistic</small></th><th class="num">p<small>p value</small></th><th>CI<small>95% confidence interval</small></th></tr>
         <tr><td>ln GDP per capita</td><td class="num keyval">2.168</td><td class="num">0.386</td><td class="num">5.61</td><td class="num">&lt;0.001</td><td>[1.344, 2.992]</td></tr>
         <tr><td>R&amp;D intensity (% GDP)</td><td class="num keyval">0.346</td><td class="num">0.073</td><td class="num">4.76</td><td class="num">&lt;0.001</td><td>[0.191, 0.501]</td></tr>
@@ -972,7 +974,7 @@ body.theme-clear .ticker .track span:nth-child(n+7){display:inline !important}
       </table>
     </div>
   </div>
-  <div class="small" style="margin-top:10px;font-size:13px">Dependent variable: ln robot density. OLS with two-sided t tests; SE = standard error; CI = 95% confidence interval. Model 1 F-test p &lt; .001; Model 2 replaces MVA and the 65+ share with ln labour cost. <span style="color:#F4D184">Gold</span> = focal income and R&amp;D coefficients.</div>
+  <div class="small" style="margin-top:10px;font-size:13px">Dependent variable: ln robot density. OLS with two-sided t tests; SE = standard error; CI = 95% confidence interval. Model 1 F-test p &lt; 0.001; Model 2 replaces MVA and the 65+ share with ln labour cost. <span style="color:#F4D184">Gold</span> = focal income and R&amp;D coefficients.</div>
   <div class="foot"><span>DSEEF011 · Group B5 · Part 3/4</span><span>Presenter: Yizhou FANG</span></div>
 </section>
 
