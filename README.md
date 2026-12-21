@@ -10,7 +10,7 @@ Use Chrome or Edge for the intended experience. Inside the HTML, press **S** to 
 
 ## Teacher note
 
-Slides 1–19 are in the single HTML file. The PowerPoint submission is a static backup with a link to this page on slide 1. If the link in PowerPoint does not open, open this page directly in a browser.
+Slides 1–21 are in the single HTML file. The PowerPoint submission is a static backup with a link to this page on slide 1. If the link in PowerPoint does not open, open this page directly in a browser.
 
 ## Credits
 
