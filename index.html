@@ -198,10 +198,10 @@ table.cmp td,table.reg td{color:#ECF3FB}
 .resid-grid img{width:100%;height:270px;object-fit:contain;display:block;background:#fff;border-radius:6px}
 @keyframes panelIn{from{opacity:0;transform:translateY(18px) scale(.985)}to{opacity:1;transform:none}}
 .slide.active .rpanel{animation:panelIn .55s both}
-.slide[data-i="10"] .rpanel:nth-child(1){animation-delay:.04s}
-.slide[data-i="10"] .rpanel:nth-child(2){animation-delay:.14s}
-.slide[data-i="10"] .rpanel:nth-child(3){animation-delay:.24s}
-.slide[data-i="10"] .rpanel:nth-child(4){animation-delay:.34s}
+.slide[data-i="11"] .rpanel:nth-child(1){animation-delay:.04s}
+.slide[data-i="11"] .rpanel:nth-child(2){animation-delay:.14s}
+.slide[data-i="11"] .rpanel:nth-child(3){animation-delay:.24s}
+.slide[data-i="11"] .rpanel:nth-child(4){animation-delay:.34s}
 body.static .rpanel{animation:none!important;opacity:1!important;transform:none!important}
 
 @keyframes roadIn{from{opacity:0;transform:translateX(-46px)}to{opacity:1;transform:none}}
@@ -340,9 +340,9 @@ body.static .automation-arm{animation:none!important;opacity:.95!important;trans
 .tip{background:rgba(7,21,38,.96);border:1px solid rgba(255,211,110,.5);box-shadow:0 14px 36px rgba(0,0,0,.42);font-size:14px;line-height:1.6;padding:11px 15px;border-radius:10px;min-width:210px;backdrop-filter:blur(7px);animation:tipIn .16s ease both}
 @keyframes tipIn{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
 
-.slide[data-i="11"] table.reg{font-size:19px}
-.slide[data-i="11"] table.reg td{padding:9px 14px}
-.slide[data-i="11"] table.reg th{padding:11px 14px}
+.slide[data-i="12"] table.reg{font-size:18.5px}
+.slide[data-i="12"] table.reg td{padding:8px 12px}
+.slide[data-i="12"] table.reg th{padding:10px 12px}
 
 .formula-card{position:absolute;right:88px;top:40px;width:502px;padding:13px 18px 12px;border:1px solid rgba(255,211,110,.45);border-radius:14px;background:#071526;box-shadow:0 14px 36px rgba(0,0,0,.30),0 0 30px rgba(255,211,110,.08);overflow:hidden;z-index:4}
 .formula-card:before{content:'';position:absolute;inset:0;background:linear-gradient(115deg,transparent 25%,rgba(255,211,110,.16) 50%,transparent 75%);transform:translateX(-120%);pointer-events:none}
@@ -445,7 +445,7 @@ body.static .slide.active{animation:none!important}
 /* one-time scan across the CI chart */
 .coef-scan{position:absolute;left:6px;right:6px;top:6px;bottom:6px;display:block;pointer-events:none;overflow:hidden}
 .coef-scan:before{content:'';position:absolute;top:0;bottom:0;left:0;width:2px;background:linear-gradient(180deg,transparent 0%,rgba(255,220,140,.9) 18%,#FFF1CC 50%,rgba(255,220,140,.9) 82%,transparent 100%);box-shadow:0 0 18px rgba(255,211,110,.8),0 0 44px rgba(255,211,110,.35);opacity:0}
-.slide[data-i="11"].active .coef-scan:before{animation:coefScan 1.15s cubic-bezier(.2,.8,.2,1) .22s both}
+.slide[data-i="12"].active .coef-scan:before{animation:coefScan 1.15s cubic-bezier(.2,.8,.2,1) .22s both}
 @keyframes coefScan{0%{left:0;opacity:0}18%{opacity:1}100%{left:100%;opacity:0}}
 body.static .coef-scan{display:none!important}
 
@@ -771,10 +771,19 @@ body.theme-clear .slide[data-i="12"] .dtable .model-meta{font-size:16.5px}
 body.theme-clear .slide[data-i="17"] .refs p{font-size:20px}
 body.theme-clear .slide[data-i="18"] table.cmp.dtable th{font-size:14px}
 
-body.theme-clear .slide[data-i="11"] table.reg{font-size:19px}
-body.theme-clear .slide[data-i="11"] table.reg td{padding:9px 14px}
-body.theme-clear .slide[data-i="11"] table.reg th{padding:11px 14px}
+body.theme-clear .slide[data-i="12"] table.reg{font-size:21.5px}
+body.theme-clear .slide[data-i="12"] table.reg td{padding:10px 12px}
+body.theme-clear .slide[data-i="12"] table.reg th{padding:10px 12px}
 body.theme-clear .slide[data-i="11"] .small{font-size:15px}
+
+/* Combined Table 3 */
+body.theme-clear .slide[data-i="12"] table.reg{font-size:21.5px}
+body.theme-clear .slide[data-i="12"] table.reg td{padding:10px 12px}
+body.theme-clear .slide[data-i="12"] table.reg th{padding:10px 12px;vertical-align:bottom}
+body.theme-clear .slide[data-i="12"] table.reg th small{display:block;font-size:12.5px;font-weight:500;letter-spacing:0;text-transform:none;line-height:1.25;color:#AFC2D6;margin-top:2px}
+body.theme-clear .slide[data-i="12"] .small{font-size:15.5px}
+body.theme-clear .slide[data-i="8"] .card{font-size:27px;line-height:1.34}
+body.theme-clear .slide[data-i="8"] .card .k{font-size:18px}
 </style></head>
 <body class="theme-night theme-craft theme-clear">
 <div id="stage">
@@ -934,7 +943,6 @@ body.theme-clear .slide[data-i="11"] .small{font-size:15px}
     <tr><td>Validity</td><td>Fishbone; industry-level check (Appendix D)</td><td>Content valid</td></tr>
     <tr><td>Diagnostics</td><td>Breusch–Pagan; Shapiro–Wilk</td><td><span class="p">p = 0.212</span>; <span class="p">p = 0.577</span></td></tr>
     <tr><td>Ethics</td><td>Secondary data; encrypted; five-year retention</td><td>No conflicts</td></tr>
-    <tr><td>Limitations</td><td>Small sample; mixed bases; cross-sectional</td><td>Flagged</td></tr>
   </table>
   <div class="banner" style="margin-top:14px"><b>Estimation.</b> OLS, two-sided t tests, F-test, α = 0.05, in RStudio and Python (Walpole et al.).</div>
   <div class="stats"><div><div class="n">n = 20</div><div class="l">Observations in both models</div></div><div><div class="n">0.784 / 0.832</div><div class="l">R², Model 1 / Model 2</div></div><div><div class="n"><span class="spearman">0.85</span></div><div class="l">Spearman–Brown reliability</div></div></div>
@@ -943,6 +951,19 @@ body.theme-clear .slide[data-i="11"] .small{font-size:15px}
 
 
 <section class="slide" data-i="8">
+  <div class="kicker">Methodology · Limitations</div>
+  <h2>Four limits, stated plainly</h2>
+  <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:4px">
+    <div class="card"><span class="k">01 · Sample size</span>Listwise deletion leaves <b>20 economies</b>. The R&amp;D coefficient is unstable: its sign is informative, its magnitude is not.</div>
+    <div class="card"><span class="k">02 · Measurement</span>France and Italy use operational stock; others use installations. Reference years are five years apart, so levels are not strictly comparable.</div>
+    <div class="card"><span class="k">03 · Cross-sectional design</span>Reverse causality—from density to wages—cannot be excluded.</div>
+    <div class="card"><span class="k">04 · Service life</span>IFR's twelve-year service life overstates active stock in automotive, biasing stock-based densities upwards.</div>
+  </div>
+  <div class="banner" style="margin-top:16px"><b>Response.</b> Compare rankings within economies; report basis and year; treat coefficients as associations, not causal effects. A panel is the next step.</div>
+  <div class="foot"><span>DSEEF011 · Group B5 · Part 3/4</span><span>Presenter: Kyenor HO</span></div>
+</section>
+
+<section class="slide" data-i="9">
   <div class="kicker">Descriptive statistics</div><h2>The 20-economy sample,<br>in numbers</h2>
   <table class="cmp dtable" style="margin-top:10px;font-size:14.5px">
     <tr><th>Variable</th><th class="num">Mean</th><th class="num">Median</th><th class="num">SD</th><th class="num">Min</th><th class="num">Max</th></tr>
@@ -962,7 +983,7 @@ body.theme-clear .slide[data-i="11"] .small{font-size:15px}
   <div class="foot"><span>DSEEF011 · Group B5 · Part 3/4</span><span>Presenter: Kyenor HO</span></div>
 </section>
 
-<section class="slide" data-i="9">
+<section class="slide" data-i="10">
   <div class="kicker">Results · industry data</div><h2>Robot density by industry,<br>seven economies</h2>
   <div class="banner" style="margin-top:6px;font-size:17px"><b>20-economy density:</b> mean <b>340.50</b> · median <b>282.50</b> · SD <b>258.39</b> &nbsp; <span class="small">(Table 1)</span></div>
   <table class="cmp dtable" style="margin-top:10px">
@@ -983,7 +1004,7 @@ body.theme-clear .slide[data-i="11"] .small{font-size:15px}
   <div class="foot"><span>DSEEF011 · Group B5 · Part 3/4</span><span>Presenter: Kyenor HO</span></div>
 </section>
 
-<section class="slide" data-i="10">
+<section class="slide" data-i="11">
   <div class="kicker">Distribution</div><h2>Density is close to log-normal</h2>
   <div style="display:grid;grid-template-columns:720px 1fr;gap:30px">
     <div class="chart-wrap"><svg id="chart9" viewBox="0 0 700 460" width="700" height="460"></svg></div>
@@ -1001,60 +1022,31 @@ body.theme-clear .slide[data-i="11"] .small{font-size:15px}
   <div class="foot"><span>DSEEF011 · Group B5 · Part 4/4</span><span>Presenter: Yizhou FANG</span></div>
 </section>
 
-<section class="slide" data-i="11">
-  <div class="kicker">Determinants</div><h2>Income carries the largest coefficient</h2>
-  <div style="display:grid;grid-template-columns:1fr 390px;gap:26px">
+<section class="slide" data-i="12">
+  <div class="kicker">Determinants · Table 3</div><h2>Income carries the largest coefficient</h2>
+  <div style="display:grid;grid-template-columns:1fr 390px;gap:24px">
     <div>
-      <div class="toggle"><button id="m1btn" class="on">Model 1</button><button id="m2btn">Model 2</button></div>
-      <table class="reg" id="regtable">
-        <tr><th>Predictor</th><th>B (p)</th></tr>
-        <tr><td>ln GDP per capita</td><td><b>1.305</b> <span class="p">(0.005)</span></td></tr>
-        <tr><td>R&amp;D intensity</td><td>0.190 <span class="p">(0.067)</span></td></tr>
-        <tr><td>Routine task intensity</td><td>0.020 <span class="p">(0.444)</span></td></tr>
-        <tr><td>Manufacturing value added</td><td>0.049 <span class="p">(0.091)</span></td></tr>
-        <tr><td>Population aged 65+</td><td>0.003 <span class="p">(0.912)</span></td></tr>
-        <tr><td>ln labour cost</td><td>—</td></tr>
-        <tr><td>R² / F</td><td>0.784 / 10.18</td></tr>
-        <tr><td>Effect size f²</td><td>3.63</td></tr>
+      <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
+        <div class="toggle" style="margin:0"><button id="m1btn" class="on">Model 1</button><button id="m2btn">Model 2</button></div>
+        <div id="modelfit" class="small" style="margin:0;font-size:14.5px;line-height:1.3">n = 20 · R² = 0.784 · F = 10.18 · f² = 3.63</div>
+      </div>
+      <table class="reg" id="regtable" style="margin-top:8px">
+        <tr><th>Predictor</th><th>B (p)<small>unstandardised coefficient (p-value)</small></th><th>SE (t) [95% CI]<small>standard error (t-statistic) [95% confidence interval]</small></th></tr>
+        <tr><td>ln GDP per capita</td><td><b>1.305</b> <span class="p">(0.005)</span></td><td>0.389 (3.35) [0.470, 2.141]</td></tr>
+        <tr><td>R&amp;D intensity</td><td>0.190 <span class="p">(0.067)</span></td><td>0.096 (1.98) [−0.015, 0.395]</td></tr>
+        <tr><td>Routine task intensity</td><td>0.020 <span class="p">(0.444)</span></td><td>0.025 (0.79) [−0.034, 0.073]</td></tr>
+        <tr><td>Manufacturing value added</td><td>0.049 <span class="p">(0.091)</span></td><td>0.027 (1.81) [−0.009, 0.107]</td></tr>
+        <tr><td>Population aged 65+</td><td>0.003 <span class="p">(0.912)</span></td><td>0.026 (0.11) [−0.053, 0.059]</td></tr>
+        <tr><td>ln labour cost</td><td>—</td><td>—</td></tr>
+        <tr><td>Constant</td><td>−10.734 <span class="p">(0.033)</span></td><td>4.527 (−2.37) [−20.444, −1.024]</td></tr>
       </table>
-      <div class="small" style="margin-top:12px">Dependent variable: aggregate manufacturing density (ln) across 20 economies. — = not included in that model. Click Model 2 for the specification that replaces MVA and 65+ with ln labour cost.</div>
+      <div class="small" style="margin-top:7px;font-size:14px;line-height:1.32">Dependent variable: ln robot density; OLS with two-sided tests; n = 20. Model 2 replaces MVA and 65+ with ln labour cost.<br>B = unstandardised coefficient; p = p-value; SE = standard error; t = t-statistic; CI = 95% confidence interval; R² = coefficient of determination; F = F-statistic; f² = Cohen's effect size.</div>
     </div>
     <div>
       <div class="chart-wrap" style="padding:6px;position:relative"><svg id="coefplot" viewBox="0 0 380 440" width="380" height="440"></svg><span class="coef-scan" aria-hidden="true"></span></div>
       <div class="small" style="margin-top:8px">Coefficient with 95% confidence interval. Dashed line at zero.</div>
     </div>
   </div>
-  <div class="stats"><div><div class="n">1.305</div><div class="l">Income coefficient, Model 1</div></div><div><div class="n">p = 0.005</div><div class="l">Two-sided t test</div></div><div><div class="n">f² = 3.63</div><div class="l">Effect size</div></div></div><div class="foot"><span>DSEEF011 · Group B5 · Part 4/4</span><span>Presenter: Yizhou FANG</span></div>
-</section>
-
-<section class="slide" data-i="12">
-  <div class="kicker">Regression results · Table 3</div><h2>Full regression table</h2>
-  <div class="grid g2" style="margin-top:12px;gap:26px">
-    <div>
-      <table class="cmp dtable regfull" style="font-size:15px">
-        <tr><th colspan="6" style="text-align:left">Model 1 · capability and task structure<br><span class="model-meta">20 economies · R² = 0.784 · F = 10.18</span></th></tr>
-        <tr><th>Predictor</th><th class="num">B<small>unstandardised coefficient</small></th><th class="num">SE<small>standard error</small></th><th class="num">t<small>t statistic</small></th><th class="num">p<small>p value</small></th><th>CI<small>95% confidence interval</small></th></tr>
-        <tr><td>ln GDP per capita</td><td class="num keyval">1.305</td><td class="num">0.389</td><td class="num">3.35</td><td class="num">0.005</td><td>[0.470, 2.141]</td></tr>
-        <tr><td>R&amp;D intensity (% GDP)</td><td class="num keyval">0.190</td><td class="num">0.096</td><td class="num">1.98</td><td class="num">0.067</td><td>[−0.015, 0.395]</td></tr>
-        <tr><td>Routine task intensity (%)</td><td class="num">0.020</td><td class="num">0.025</td><td class="num">0.79</td><td class="num">0.444</td><td>[−0.034, 0.073]</td></tr>
-        <tr><td>Manufacturing value added (%)</td><td class="num">0.049</td><td class="num">0.027</td><td class="num">1.81</td><td class="num">0.091</td><td>[−0.009, 0.107]</td></tr>
-        <tr><td>Population aged 65+ (%)</td><td class="num">0.003</td><td class="num">0.026</td><td class="num">0.11</td><td class="num">0.912</td><td>[−0.053, 0.059]</td></tr>
-        <tr><td>Constant</td><td class="num">−10.734</td><td class="num">4.527</td><td class="num">−2.37</td><td class="num">0.033</td><td>[−20.444, −1.024]</td></tr>
-      </table>
-    </div>
-    <div>
-      <table class="cmp dtable regfull" style="font-size:15px">
-        <tr><th colspan="6" style="text-align:left">Model 2 · adding labour cost<br><span class="model-meta">20 economies · R² = 0.832 · F = 18.51</span></th></tr>
-        <tr><th>Predictor</th><th class="num">B<small>unstandardised coefficient</small></th><th class="num">SE<small>standard error</small></th><th class="num">t<small>t statistic</small></th><th class="num">p<small>p value</small></th><th>CI<small>95% confidence interval</small></th></tr>
-        <tr><td>ln GDP per capita</td><td class="num keyval">2.168</td><td class="num">0.386</td><td class="num">5.61</td><td class="num">&lt;0.001</td><td>[1.344, 2.992]</td></tr>
-        <tr><td>R&amp;D intensity (% GDP)</td><td class="num keyval">0.346</td><td class="num">0.073</td><td class="num">4.76</td><td class="num">&lt;0.001</td><td>[0.191, 0.501]</td></tr>
-        <tr><td>Routine task intensity (%)</td><td class="num">0.035</td><td class="num">0.014</td><td class="num">2.43</td><td class="num">0.028</td><td>[0.004, 0.066]</td></tr>
-        <tr><td>ln labour cost</td><td class="num">−1.124</td><td class="num">0.349</td><td class="num">−3.22</td><td class="num">0.006</td><td>[−1.868, −0.381]</td></tr>
-        <tr><td>Constant</td><td class="num">−8.131</td><td class="num">3.820</td><td class="num">−2.13</td><td class="num">0.050</td><td>[−16.274, 0.011]</td></tr>
-      </table>
-    </div>
-  </div>
-  <div class="small" style="margin-top:10px;font-size:14.5px">Dependent variable: ln robot density. OLS, two-sided t tests. Model 1 F-test p &lt; 0.001; Model 2 replaces MVA and the 65+ share with ln labour cost. <span style="color:#F4D184">Gold</span> = focal income and R&amp;D coefficients.</div>
   <div class="foot"><span>DSEEF011 · Group B5 · Part 4/4</span><span>Presenter: Yizhou FANG</span></div>
 </section>
 
@@ -1621,7 +1613,7 @@ body.theme-clear .slide[data-i="11"] .small{font-size:15px}
 </script>
 <script>
 const ECON=[['Mexico',62],['Hungary',172],['Finland',183],['Spain',183],['France',195],['Slovakia',210],['Czechia',216],['Belgium*',232],['Italy',237],['Austria',272],['Netherlands',293],['Switzerland',294],['United States',307],['Slovenia',315],['Denmark',329],['Sweden',377],['Japan',446],['Germany',449],['Singapore',818],['Republic of Korea',1220]];
-const NOTES=["Good morning, everyone. Thank you for being here. I'm Qijun, from Group B5. Robots are changing factories around the world, but adoption is uneven: some industries use many robots, others very few. Today we explain that pattern.","Let me take you through our roadmap: the questions; the problem and method; the results; and the explanation and conclusion. We combine industry data, a cross-country model and careful measurement to show not just where robots are used, but why.","Thank you, Qijun. We ask three questions. First, which manufacturing industries have the highest robot density, and is the ranking consistent across countries? Second, why does density differ—do income, R&D intensity, routine task intensity and population ageing explain it? Third, does the ranking survive stock versus installation measures? These are descriptive, explanatory and robustness questions. I will now show why they matter.","Now, why do these questions matter? Figure 1 shows robot density by industry. Each row is an industry; each dot is a country; the gold bar is the middle value. Motor vehicles are highest in every country: 955 in Italy, 560 in France and 85 in Germany—2.3 to 9.1 times the average. The leader is stable. The second tier is not: it changes by country. That is the puzzle. Yash will now take you through the literature and method.","Three families of explanation. Labour-market conditions: ageing and wages make capital cheaper than labour. Institutions and culture: bargaining power and cultural tightness can raise adoption. Technological capability: robots pay off only if firms can integrate them.\nEach works at a different level. None compares industry rankings within a common set of economies. That is the gap we fill.","Thank you, Yash. Our design is quantitative, secondary-data and comparative. The unit is the country-industry cell, and density is robots per 10,000 manufacturing employees. Seven economies give 27 cells; the regression uses 20 countries. They are different samples because they answer different questions. Sources are the IFR, Eurostat, national agencies, the World Bank, the ILO and the Penn World Table. We managed the project with the O.P.E.R.A cycle.","There are two models, and they have different jobs. Model 1 is our preferred model: it uses income, R&D, routine task intensity, manufacturing value added and the 65+ share to capture capability, task structure and demography.\nWith only 20 countries, adding labour cost to that model would create collinearity—income and labour cost overlap, so the standard errors would inflate. Model 2 is a stress test: it swaps MVA and the 65+ share for labour cost, so we can see whether the income and R&D story survives.\nEach coefficient gets a two-sided t-test. We use t because the population variance is unknown; with 20 countries we estimate it, so coefficient over standard error follows a t distribution with 14 or 15 residual degrees of freedom. We use two-sided at alpha 0.05 because we allow either sign. The F-test is needed because separate t-tests do not test the model jointly: it asks whether all slopes are zero together. Both models reject that null, p < 0.001. Reliability .74, corrected .85; validity fishbone; limits small sample, mixed bases and cross-section.","Table 1 describes the 20-economy sample. The key point is its shape: mean 340.5, median 282.5, skewness 2.34. Mean above median means density is right-skewed—which is why we use logs. That shape, not convenience, drives the log choice. R&D ranges from 0.25 to 4.94% of GDP.","Table 2 gives the industry densities behind Figure 1. France and Italy are operational stock; Germany, Spain, the UK, the US and China are annual installations. Bases differ, so only within-economy comparisons are safe. n.r. means no matching row. The total manufacturing row is the all-manufacturing average. For the 20-economy density sample, mean 340.50, median 282.50, SD 258.39.","Thank you, Kyenor. Figure 2 shows the distribution. On the left, the histogram and box plot show ln density across all 27 country–industry cells. The box plot uses the five-number summary: minimum 2.19, Q1 3.46, median 4.05, Q3 4.94, maximum 6.86. The box spans Q1–Q3, so the IQR is 1.48; the whiskers reach the extremes, and no point lies beyond 1.5 IQR—no outliers. The histogram is broadly symmetric. On the right, the same 27 cells are ranked: raw they form a curve; after ln they sit close to a straight line. That is why we use logs; no single cell dominates.","Think of the two models as a baseline and a stress test. Model 1 is preferred; Model 2 swaps in labour cost. The chart on the right plots each coefficient with a 95% confidence interval; the dashed line is zero. R² is the share of variance explained—.784 and .832. We are not choosing by R². We are testing whether the story survives.\nIncome is the headline: positive and significant in both models. R&D is more sensitive. It is positive but weak in Model 1, and stronger in Model 2 once labour cost is controlled. Labour cost is negative because it overlaps with income; that is collinearity, not a causal effect. With only 20 countries, we replace controls rather than stacking them. Robust income, fragile R&D—that is the key result.","This is the full table: both models, standard errors, t values, p values, confidence intervals and constants. I won't read every row. A 95% interval that excludes zero corresponds to p < .05. Check the confidence intervals: income stays above zero in both models; R&D crosses zero in Model 1 but not in Model 2; labour cost stays below zero. The table is here so you can verify the story, not to repeat it.","Diagnostics are clean. Figure 3 shows four diagnostic panels: residuals vs fitted, Q-Q, scale-location and leverage. Residuals stay near zero; Q-Q points sit close to the line; spread is fairly constant; no point has high leverage. Breusch–Pagan p = 0.212; Shapiro–Wilk p = 0.577. The log-linear OLS specification is appropriate. These checks matter because t and F tests rely on OLS assumptions.","Task structure explains the stable leader: long runs, repetition, fixed sequences, tight tolerances. Sunk investment then locks a plant into a process and exposes it to hold-up—once the money is sunk, bargaining power shifts. Automation protects the quasi-rent, the extra return on that investment. Tasks explain the stable part; national composition explains the moving part. The second tier reflects what each country is good at, not a fixed ladder. Measurement basis changes levels, not within-economy rankings. Our income result echoes Graetz and Michaels; the weak R&D result is less comfortable for capability accounts. The effect-size bars show f² = 3.63 and 4.95, both large. The limits are a small sample, mixed bases and cross-section; we describe associations, not causes.","Three answers. Vehicles lead everywhere. The second tier is national. Income is the strongest correlate, with R&D becoming significant once labour cost enters. Three recommendations: report density with its basis and year; target second-tier industries; build an industry panel to test reverse causality. The recommendations follow from those three findings. The leader is stable; the second tier is national.","Thank you — questions and discussion.","Not presented — references and appendices (slides 17–22).","Not presented — references and appendices (slides 17–22).","Not presented — references and appendices (slides 17–22).","Not presented — references and appendices (slides 17–22).","Not presented — references and appendices (slides 17–22).","Appendix D, Figure D1: partial regression plots for the 27 country–industry cells. Each slope is the industry-level coefficient; R² = 0.764, F(5, 21) = 13.63. It is a supplementary check, not a third research question."]; DOTS=[{"c": "Germany", "i": "Automotive", "v": 85.5, "v2": 85.5}, {"c": "Spain", "i": "Automotive", "v": 103.9, "v2": 103.9}, {"c": "China", "i": "Automotive", "v": 116.4, "v2": 116.4}, {"c": "USA", "i": "Automotive", "v": 123.1, "v2": 123.1}, {"c": "UK", "i": "Automotive", "v": 135.2, "v2": 135.2}, {"c": "France", "i": "Automotive", "v": 560.0, "v2": 560.0}, {"c": "Italy", "i": "Automotive", "v": 955.0, "v2": 955.0}, {"c": "Spain", "i": "Electrical / electronics", "v": 9.9, "v2": 9.9}, {"c": "Germany", "i": "Electrical / electronics", "v": 23.5, "v2": 23.5}, {"c": "USA", "i": "Electrical / electronics", "v": 26.5, "v2": 26.5}, {"c": "China", "i": "Electrical / electronics", "v": 41.6, "v2": 41.6}, {"c": "France", "i": "Electrical / electronics", "v": 65.7, "v2": 65.7}, {"c": "UK", "i": "Metal and machinery", "v": 5.8, "v2": 5.8}, {"c": "USA", "i": "Metal and machinery", "v": 16.2, "v2": 16.2}, {"c": "China", "i": "Metal and machinery", "v": 19.1, "v2": 19.1}, {"c": "Germany", "i": "Metal and machinery", "v": 20.0, "v2": 20.0}, {"c": "Spain", "i": "Metal and machinery", "v": 25.6, "v2": 25.6}, {"c": "France", "i": "Metal and machinery", "v": 82.4, "v2": 82.4}, {"c": "Italy", "i": "Metal and machinery", "v": 281.4, "v2": 281.4}, {"c": "Spain", "i": "Plastics and chemicals", "v": 11.8, "v2": 11.8}, {"c": "Germany", "i": "Plastics and chemicals", "v": 19.3, "v2": 19.3}, {"c": "France", "i": "Plastics and chemicals", "v": 93.3, "v2": 93.3}, {"c": "Italy", "i": "Plastics and chemicals", "v": 459.4, "v2": 459.4}, {"c": "Germany", "i": "Food and beverage", "v": 6.4, "v2": 6.4}, {"c": "Spain", "i": "Food and beverage", "v": 11.1, "v2": 11.1}, {"c": "UK", "i": "Food and beverage", "v": 11.6, "v2": 11.6}, {"c": "France", "i": "Food and beverage", "v": 57.5, "v2": 57.5}, {"c": "Italy", "i": "Food and beverage", "v": 304.3, "v2": 304.3}, {"c": "UK", "i": "All manufacturing", "v": 14.8, "v2": 14.8}, {"c": "Spain", "i": "All manufacturing", "v": 19.8, "v2": 19.8}, {"c": "China", "i": "All manufacturing", "v": 26.4, "v2": 26.4}, {"c": "USA", "i": "All manufacturing", "v": 29.3, "v2": 29.3}, {"c": "Germany", "i": "All manufacturing", "v": 36.6, "v2": 36.6}, {"c": "France", "i": "All manufacturing", "v": 101.3, "v2": 101.3}, {"c": "Italy", "i": "All manufacturing", "v": 244.5, "v2": 244.5}];
+const NOTES=["Good morning, everyone. Thank you for being here. I'm Qijun, from Group B5. Robots are changing factories around the world, but adoption is uneven: some industries use many robots, others very few. Today we explain that pattern.","Let me take you through our roadmap: the questions; the problem and method; the results; and the explanation and conclusion. We combine industry data, a cross-country model and careful measurement to show not just where robots are used, but why.","Thank you, Qijun. We ask three questions. First, which manufacturing industries have the highest robot density, and is the ranking consistent across countries? Second, why does density differ—do income, R&D intensity, routine task intensity and population ageing explain it? Third, does the ranking survive stock versus installation measures? These are descriptive, explanatory and robustness questions. I will now show why they matter.","Now, why do these questions matter? Figure 1 shows robot density by industry. Each row is an industry; each dot is a country; the gold bar is the middle value. Motor vehicles are highest in every country: 955 in Italy, 560 in France and 85 in Germany—2.3 to 9.1 times the average. The leader is stable. The second tier is not: it changes by country. That is the puzzle. Yash will now take you through the literature and method.","Three families of explanation. Labour-market conditions: ageing and wages make capital cheaper than labour. Institutions and culture: bargaining power and cultural tightness can raise adoption. Technological capability: robots pay off only if firms can integrate them.\nEach works at a different level. None compares industry rankings within a common set of economies. That is the gap we fill.","Thank you, Yash. Our design is quantitative, secondary-data and comparative. The unit is the country-industry cell, and density is robots per 10,000 manufacturing employees. Seven economies give 27 cells; the regression uses 20 countries. They are different samples because they answer different questions. Sources are the IFR, Eurostat, national agencies, the World Bank, the ILO and the Penn World Table. We managed the project with the O.P.E.R.A cycle.","There are two models, and they have different jobs. Model 1 is our preferred model: it uses income, R&D, routine task intensity, manufacturing value added and the 65+ share to capture capability, task structure and demography.\nWith only 20 countries, adding labour cost to that model would create collinearity—income and labour cost overlap, so the standard errors would inflate. Model 2 is a stress test: it swaps MVA and the 65+ share for labour cost, so we can see whether the income and R&D story survives.\nEach coefficient gets a two-sided t-test. We use t because the population variance is unknown; with 20 countries we estimate it, so coefficient over standard error follows a t distribution with 14 or 15 residual degrees of freedom. We use two-sided at alpha 0.05 because we allow either sign. The F-test is needed because separate t-tests do not test the model jointly: it asks whether all slopes are zero together. Both models reject that null, p < 0.001. Reliability .74, corrected .85; validity fishbone. The four limitations are on the next slide.","Four limitations. First, sample size: listwise deletion leaves 20 economies, so R&D's magnitude is unstable. Second, measurement: France and Italy use stock, others installations, with reference years five years apart, so levels are not strictly comparable. Third, the data are cross-sectional, so reverse causality cannot be excluded. Fourth, the IFR's twelve-year service life overstates active stock in automotive. We respond by comparing within economies, reporting basis and year, and treating coefficients as associations. A panel is the next step.","Table 1 describes the 20-economy sample. The key point is its shape: mean 340.5, median 282.5, skewness 2.34. Mean above median means density is right-skewed—which is why we use logs. That shape, not convenience, drives the log choice. R&D ranges from 0.25 to 4.94% of GDP.","Table 2 gives the industry densities behind Figure 1. France and Italy are operational stock; Germany, Spain, the UK, the US and China are annual installations. Bases differ, so only within-economy comparisons are safe. n.r. means no matching row. The total manufacturing row is the all-manufacturing average. For the 20-economy density sample, mean 340.50, median 282.50, SD 258.39.","Thank you, Kyenor. Figure 2 shows the distribution. On the left, the histogram and box plot show ln density across all 27 country–industry cells. The box plot uses the five-number summary: minimum 2.19, Q1 3.46, median 4.05, Q3 4.94, maximum 6.86. The box spans Q1–Q3, so the IQR is 1.48; the whiskers reach the extremes, and no point lies beyond 1.5 IQR—no outliers. The histogram is broadly symmetric. On the right, the same 27 cells are ranked: raw they form a curve; after ln they sit close to a straight line. That is why we use logs; no single cell dominates.","This is Table 3, now in one table. The first column is B, unstandardised coefficient, with the p-value in parentheses. The second column combines standard error, t-statistic and the 95% confidence interval: SE (t) [95% CI]. Use the toggle for Model 1 or Model 2. Model 1 is the baseline; Model 2 adds labour cost and drops MVA and 65+. Income has the largest coefficient in both; R&D becomes significant once labour cost enters. The fit line reports n, R², F and f². I will not read every row; the table supports the story, and the chart shows the confidence intervals.","Diagnostics are clean. Figure 3 shows four diagnostic panels: residuals vs fitted, Q-Q, scale-location and leverage. Residuals stay near zero; Q-Q points sit close to the line; spread is fairly constant; no point has high leverage. Breusch–Pagan p = 0.212; Shapiro–Wilk p = 0.577. The log-linear OLS specification is appropriate. These checks matter because t and F tests rely on OLS assumptions.","Task structure explains the stable leader: long runs, repetition, fixed sequences, tight tolerances. Sunk investment then locks a plant into a process and exposes it to hold-up—once the money is sunk, bargaining power shifts. Automation protects the quasi-rent, the extra return on that investment. Tasks explain the stable part; national composition explains the moving part. The second tier reflects what each country is good at, not a fixed ladder. Measurement basis changes levels, not within-economy rankings. Our income result echoes Graetz and Michaels; the weak R&D result is less comfortable for capability accounts. The effect-size bars show f² = 3.63 and 4.95, both large. The limits are a small sample, mixed bases and cross-section; we describe associations, not causes.","Three answers. Vehicles lead everywhere. The second tier is national. Income is the strongest correlate, with R&D becoming significant once labour cost enters. Three recommendations: report density with its basis and year; target second-tier industries; build an industry panel to test reverse causality. The recommendations follow from those three findings. The leader is stable; the second tier is national.","Thank you — questions and discussion.","Not presented — references and appendices (slides 17–22).","Not presented — references and appendices (slides 17–22).","Not presented — references and appendices (slides 17–22).","Not presented — references and appendices (slides 17–22).","Not presented — references and appendices (slides 17–22).","Appendix D, Figure D1: partial regression plots for the 27 country–industry cells. Each slope is the industry-level coefficient; R² = 0.764, F(5, 21) = 13.63. It is a supplementary check, not a third research question."]; DOTS=[{"c": "Germany", "i": "Automotive", "v": 85.5, "v2": 85.5}, {"c": "Spain", "i": "Automotive", "v": 103.9, "v2": 103.9}, {"c": "China", "i": "Automotive", "v": 116.4, "v2": 116.4}, {"c": "USA", "i": "Automotive", "v": 123.1, "v2": 123.1}, {"c": "UK", "i": "Automotive", "v": 135.2, "v2": 135.2}, {"c": "France", "i": "Automotive", "v": 560.0, "v2": 560.0}, {"c": "Italy", "i": "Automotive", "v": 955.0, "v2": 955.0}, {"c": "Spain", "i": "Electrical / electronics", "v": 9.9, "v2": 9.9}, {"c": "Germany", "i": "Electrical / electronics", "v": 23.5, "v2": 23.5}, {"c": "USA", "i": "Electrical / electronics", "v": 26.5, "v2": 26.5}, {"c": "China", "i": "Electrical / electronics", "v": 41.6, "v2": 41.6}, {"c": "France", "i": "Electrical / electronics", "v": 65.7, "v2": 65.7}, {"c": "UK", "i": "Metal and machinery", "v": 5.8, "v2": 5.8}, {"c": "USA", "i": "Metal and machinery", "v": 16.2, "v2": 16.2}, {"c": "China", "i": "Metal and machinery", "v": 19.1, "v2": 19.1}, {"c": "Germany", "i": "Metal and machinery", "v": 20.0, "v2": 20.0}, {"c": "Spain", "i": "Metal and machinery", "v": 25.6, "v2": 25.6}, {"c": "France", "i": "Metal and machinery", "v": 82.4, "v2": 82.4}, {"c": "Italy", "i": "Metal and machinery", "v": 281.4, "v2": 281.4}, {"c": "Spain", "i": "Plastics and chemicals", "v": 11.8, "v2": 11.8}, {"c": "Germany", "i": "Plastics and chemicals", "v": 19.3, "v2": 19.3}, {"c": "France", "i": "Plastics and chemicals", "v": 93.3, "v2": 93.3}, {"c": "Italy", "i": "Plastics and chemicals", "v": 459.4, "v2": 459.4}, {"c": "Germany", "i": "Food and beverage", "v": 6.4, "v2": 6.4}, {"c": "Spain", "i": "Food and beverage", "v": 11.1, "v2": 11.1}, {"c": "UK", "i": "Food and beverage", "v": 11.6, "v2": 11.6}, {"c": "France", "i": "Food and beverage", "v": 57.5, "v2": 57.5}, {"c": "Italy", "i": "Food and beverage", "v": 304.3, "v2": 304.3}, {"c": "UK", "i": "All manufacturing", "v": 14.8, "v2": 14.8}, {"c": "Spain", "i": "All manufacturing", "v": 19.8, "v2": 19.8}, {"c": "China", "i": "All manufacturing", "v": 26.4, "v2": 26.4}, {"c": "USA", "i": "All manufacturing", "v": 29.3, "v2": 29.3}, {"c": "Germany", "i": "All manufacturing", "v": 36.6, "v2": 36.6}, {"c": "France", "i": "All manufacturing", "v": 101.3, "v2": 101.3}, {"c": "Italy", "i": "All manufacturing", "v": 244.5, "v2": 244.5}];
 const slides=[...document.querySelectorAll('.slide')];
 let idx=0, notesWin=null, currentAnim=null;
 function fit(){
@@ -1648,8 +1640,8 @@ function show(n){
   if(i===19) animateFishbone();
   if(i===20) buildAeiou();
   if(i===14) buildChart11();
-  if(i===10){ animateHist(); animateRankSize(); }
-  if(i===11){ setModel(1); const rt=document.getElementById('regtable'); if(rt){wrapNumbersIn(rt); animateTokens(rt);} }
+  if(i===11){ animateHist(); animateRankSize(); }
+  if(i===12){ setModel(1); const rt=document.getElementById('regtable'); if(rt){wrapNumbersIn(rt); animateTokens(rt);} }
   slides[idx].querySelectorAll('table.dtable').forEach(tb=>wrapNumbersIn(tb));
   animateTokens(slides[idx]);
  }
@@ -1660,7 +1652,7 @@ document.addEventListener('keydown',e=>{
   else if(e.key==='f'||e.key==='F'){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();}
   else if(e.key==='Home') show(0); else if(e.key==='End') show(slides.length-1);
 });
-const NOTES_SHELL="<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><title>Speaker view — 11:20 target</title>\n<style>\nbody{margin:0;padding:18px;background:#111;color:#eee;font-family:Arial,Helvetica,sans-serif}\nh1{font-size:18px;color:#BF9B30;margin:0 0 4px}\n#clock{position:fixed;right:18px;top:12px;text-align:right;font-variant-numeric:tabular-nums}\n#timer{font-size:30px;color:#ddd;line-height:1}\n#left{font-size:17px;color:#9fb0c4;margin-top:4px}\n#left.warn{color:#e6b450}\n#left.over{color:#e06666}\n#pos{font-size:14px;color:#999;margin-bottom:6px}\n#target{font-size:14px;color:#BF9B30;margin-bottom:12px}\n#notes{font-size:19px;line-height:1.55;white-space:pre-wrap;background:#1d1d1d;border-radius:10px;padding:18px;min-height:300px}\n#next{margin-top:14px;font-size:14px;color:#999}\n#reset{position:fixed;left:18px;bottom:14px;background:transparent;border:1px solid #555;color:#bbb;border-radius:8px;padding:7px 12px;font-size:13px;cursor:pointer}\n</style></head>\n<body>\n<div id=\"clock\"><div id=\"timer\">00:00</div><div id=\"left\">11:20 left</div></div>\n<h1>Speaker view — DSEEF011 Group B5</h1>\n<div id=\"pos\">Slide —</div>\n<div id=\"target\">Target: 11:20 total</div>\n<div id=\"notes\">Press S in the main window.</div>\n<div id=\"next\"></div>\n<button id=\"reset\">Reset 11:20</button>\n<script>\nlet state={idx:0,notes:[],total:22}, start=Date.now();\n// Seconds per slide for the presented core (slides 1–14). Appendix slides are not presented.\nconst TIMES=[35,35,35,35,32,35,106,25,32,55,70,40,34,75,36];\nconst TARGET=TIMES.reduce((a,b)=>a+b,0); // 690\nconst CUM=[]; let acc=0; TIMES.forEach(t=>{acc+=t; CUM.push(acc);});\nfunction fmt(s){s=Math.max(0,s); return String(Math.floor(s/60)).padStart(2,'0')+':'+String(Math.floor(s%60)).padStart(2,'0');}\nwindow.addEventListener('message',e=>{\n  const m=e.data||{};\n  if(m.type==='init'){state={idx:m.idx,notes:m.notes,total:m.total};render();}\n  if(m.type==='state'){state.idx=m.idx;render();}\n});\nfunction render(){\n  document.getElementById('pos').textContent='Slide '+(state.idx+1)+' / '+state.total;\n  const tg=document.getElementById('target');\n  if(state.idx < TIMES.length){\n    const t=CUM[state.idx];\n    tg.textContent='Target finish: '+fmt(t)+' / '+fmt(TARGET);\n    tg.style.color='#BF9B30';\n  } else {\n    tg.textContent='Appendix / not presented — move on';\n    tg.style.color='#8a97a6';\n  }\n  const t=(state.notes||[])[state.idx]||'(no notes)';\n  document.getElementById('notes').textContent=t;\n  const nx=(state.idx+1)<state.total ? ((state.notes||[])[state.idx+1]||'') : '';\n  document.getElementById('next').textContent = nx ? ('Next slide notes: '+nx.slice(0,220)+(nx.length>220?'…':'')) : 'Last slide';\n}\ndocument.getElementById('reset').onclick=()=>{start=Date.now();};\nsetInterval(()=>{\n  const s=Math.floor((Date.now()-start)/1000);\n  document.getElementById('timer').textContent=fmt(s);\n  const remain=TARGET-s;\n  const el=document.getElementById('left');\n  if(remain>=0){el.textContent=fmt(remain)+' left'; el.className=remain<=60?'warn':'';}\n  else {el.textContent='OVER '+fmt(-remain); el.className='over';}\n},500);\n<\\/script>\n</body></html>\n";
+const NOTES_SHELL="<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><title>Speaker view — 11:20 target</title>\n<style>\nbody{margin:0;padding:18px;background:#111;color:#eee;font-family:Arial,Helvetica,sans-serif}\nh1{font-size:18px;color:#BF9B30;margin:0 0 4px}\n#clock{position:fixed;right:18px;top:12px;text-align:right;font-variant-numeric:tabular-nums}\n#timer{font-size:30px;color:#ddd;line-height:1}\n#left{font-size:17px;color:#9fb0c4;margin-top:4px}\n#left.warn{color:#e6b450}\n#left.over{color:#e06666}\n#pos{font-size:14px;color:#999;margin-bottom:6px}\n#target{font-size:14px;color:#BF9B30;margin-bottom:12px}\n#notes{font-size:19px;line-height:1.55;white-space:pre-wrap;background:#1d1d1d;border-radius:10px;padding:18px;min-height:300px}\n#next{margin-top:14px;font-size:14px;color:#999}\n#reset{position:fixed;left:18px;bottom:14px;background:transparent;border:1px solid #555;color:#bbb;border-radius:8px;padding:7px 12px;font-size:13px;cursor:pointer}\n</style></head>\n<body>\n<div id=\"clock\"><div id=\"timer\">00:00</div><div id=\"left\">11:20 left</div></div>\n<h1>Speaker view — DSEEF011 Group B5</h1>\n<div id=\"pos\">Slide —</div>\n<div id=\"target\">Target: 11:20 total</div>\n<div id=\"notes\">Press S in the main window.</div>\n<div id=\"next\"></div>\n<button id=\"reset\">Reset 11:20</button>\n<script>\nlet state={idx:0,notes:[],total:22}, start=Date.now();\n// Seconds per slide for the presented core (slides 1–14). Appendix slides are not presented.\nconst TIMES=[35,35,35,35,32,35,106,40,25,32,55,70,34,75,36];\nconst TARGET=TIMES.reduce((a,b)=>a+b,0); // 690\nconst CUM=[]; let acc=0; TIMES.forEach(t=>{acc+=t; CUM.push(acc);});\nfunction fmt(s){s=Math.max(0,s); return String(Math.floor(s/60)).padStart(2,'0')+':'+String(Math.floor(s%60)).padStart(2,'0');}\nwindow.addEventListener('message',e=>{\n  const m=e.data||{};\n  if(m.type==='init'){state={idx:m.idx,notes:m.notes,total:m.total};render();}\n  if(m.type==='state'){state.idx=m.idx;render();}\n});\nfunction render(){\n  document.getElementById('pos').textContent='Slide '+(state.idx+1)+' / '+state.total;\n  const tg=document.getElementById('target');\n  if(state.idx < TIMES.length){\n    const t=CUM[state.idx];\n    tg.textContent='Target finish: '+fmt(t)+' / '+fmt(TARGET);\n    tg.style.color='#BF9B30';\n  } else {\n    tg.textContent='Appendix / not presented — move on';\n    tg.style.color='#8a97a6';\n  }\n  const t=(state.notes||[])[state.idx]||'(no notes)';\n  document.getElementById('notes').textContent=t;\n  const nx=(state.idx+1)<state.total ? ((state.notes||[])[state.idx+1]||'') : '';\n  document.getElementById('next').textContent = nx ? ('Next slide notes: '+nx.slice(0,220)+(nx.length>220?'…':'')) : 'Last slide';\n}\ndocument.getElementById('reset').onclick=()=>{start=Date.now();};\nsetInterval(()=>{\n  const s=Math.floor((Date.now()-start)/1000);\n  document.getElementById('timer').textContent=fmt(s);\n  const remain=TARGET-s;\n  const el=document.getElementById('left');\n  if(remain>=0){el.textContent=fmt(remain)+' left'; el.className=remain<=60?'warn':'';}\n  else {el.textContent='OVER '+fmt(-remain); el.className='over';}\n},500);\n<\\/script>\n</body></html>\n";
 function openNotes(){
   if(window.toggleNotesPanel) window.toggleNotesPanel();
 }
@@ -1868,14 +1860,30 @@ function animateRankSize(){ runRankSize(false); }
 })();
 /* ---------- slide 10: model toggle ---------- */
 const MODELS={
- 1:{rows:[['ln GDP per capita','<b>1.305</b> <span class="p">(0.005)</span>'],['R&amp;D intensity','0.190 <span class="p">(0.067)</span>'],['Routine task intensity','0.020 <span class="p">(0.444)</span>'],['Manufacturing value added','0.049 <span class="p">(0.091)</span>'],['Population aged 65+','0.003 <span class="p">(0.912)</span>'],['ln labour cost','—'],['R² / F','0.784 / 10.18'],['Effect size f²','3.63']]},
- 2:{rows:[['ln GDP per capita','<b>2.168</b> <span class="p">(&lt; 0.001)</span>'],['R&amp;D intensity','<b>0.346</b> <span class="p">(&lt; 0.001)</span>'],['Routine task intensity','0.035 <span class="p">(0.028)</span>'],['Manufacturing value added','—'],['Population aged 65+','—'],['ln labour cost','<b>−1.124</b> <span class="p">(0.006)</span>'],['R² / F','0.832 / 18.51'],['Effect size f²','4.95']]}
+ 1:{fit:'n = 20 · R² = 0.784 · F = 10.18 · f² = 3.63', rows:[
+  ['ln GDP per capita','<b>1.305</b> <span class="p">(0.005)</span>','0.389 (3.35) [0.470, 2.141]'],
+  ['R&amp;D intensity','0.190 <span class="p">(0.067)</span>','0.096 (1.98) [−0.015, 0.395]'],
+  ['Routine task intensity','0.020 <span class="p">(0.444)</span>','0.025 (0.79) [−0.034, 0.073]'],
+  ['Manufacturing value added','0.049 <span class="p">(0.091)</span>','0.027 (1.81) [−0.009, 0.107]'],
+  ['Population aged 65+','0.003 <span class="p">(0.912)</span>','0.026 (0.11) [−0.053, 0.059]'],
+  ['ln labour cost','—','—'],
+  ['Constant','−10.734 <span class="p">(0.033)</span>','4.527 (−2.37) [−20.444, −1.024]']
+ ]},
+ 2:{fit:'n = 20 · R² = 0.832 · F = 18.51 · f² = 4.95', rows:[
+  ['ln GDP per capita','<b>2.168</b> <span class="p">(&lt; 0.001)</span>','0.386 (5.61) [1.344, 2.992]'],
+  ['R&amp;D intensity','<b>0.346</b> <span class="p">(&lt; 0.001)</span>','0.073 (4.76) [0.191, 0.501]'],
+  ['Routine task intensity','0.035 <span class="p">(0.028)</span>','0.014 (2.43) [0.004, 0.066]'],
+  ['Manufacturing value added','—','—'],
+  ['Population aged 65+','—','—'],
+  ['ln labour cost','<b>−1.124</b> <span class="p">(0.006)</span>','0.349 (−3.22) [−1.868, −0.381]'],
+  ['Constant','−8.131 <span class="p">(0.050)</span>','3.820 (−2.13) [−16.274, 0.011]']
+ ]}
 };
 function setModel(n){
   const b1=document.getElementById('m1btn'),b2=document.getElementById('m2btn'); if(!b1) return;
   b1.classList.toggle('on',n===1); b2.classList.toggle('on',n===2);
   const tbl=document.getElementById('regtable'); const rows=tbl.querySelectorAll('tr');
-  MODELS[n].rows.forEach((r,i)=>{ if(rows[i+1]){ rows[i+1].children[0].innerHTML=r[0]; rows[i+1].children[1].innerHTML=r[1]; } });
+  MODELS[n].rows.forEach((r,i)=>{ if(rows[i+1]){ rows[i+1].children[0].innerHTML=r[0]; rows[i+1].children[1].innerHTML=r[1]; rows[i+1].children[2].innerHTML=r[2]; } }); const fit=document.getElementById('modelfit'); if(fit) fit.innerHTML=MODELS[n].fit;
   buildCoef(n);
 }
 document.getElementById('m1btn')?.addEventListener('click',()=>{setModel(1); const rt=document.getElementById('regtable'); if(rt){wrapNumbersIn(rt); animateTokens(rt);}});
@@ -2043,7 +2051,7 @@ function buildCoef(m){
   setTimeout(()=>{anim.forEach(a=>{a.line.setAttribute('x1',X(a.lo));a.line.setAttribute('x2',X(a.hi));a.cap1.setAttribute('x1',X(a.lo));a.cap1.setAttribute('x2',X(a.lo));a.cap2.setAttribute('x1',X(a.hi));a.cap2.setAttribute('x2',X(a.hi));a.dot.setAttribute('cx',X((a.lo+a.hi)/2));});},1100);
   if(window._coefPulse) cancelAnimationFrame(window._coefPulse);
   const pulse=()=>{
-    if(document.querySelector('.slide[data-i="11"]').classList.contains('active')){
+    if(document.querySelector('.slide[data-i="12"]').classList.contains('active')){
       const t=performance.now()/1000, wave=Math.sin(t*2.6);
       anim.forEach(a=>{
         const mid=(a.lo+a.hi)/2, half=(a.hi-a.lo)/2;
