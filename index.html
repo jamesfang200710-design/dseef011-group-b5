@@ -2597,6 +2597,15 @@ body.theme-clear .slide.title-slide .members{
   background:rgba(4,16,32,.82);border-radius:12px;
   box-shadow:0 8px 24px rgba(0,0,0,.28);color:#E7F0FA;
 }
+
+/* Keep the cover title and subtitle clear of the orbiting HUD chips */
+body.theme-clear .slide[data-i="1"] h1,
+body.theme-clear .slide[data-i="1"] .title-tagline,
+body.theme-clear .slide[data-i="1"] .sub{position:relative;z-index:40}
+body.theme-clear .slide[data-i="1"] .title-tagline{font-size:56px!important;max-width:1000px}
+body.theme-clear .slide[data-i="1"] .sub{font-size:29px;max-width:960px}
+
+body.theme-clear .slide[data-i="16"] .sub{font-size:29px;max-width:960px;position:relative;z-index:40}
 </style>
 <script>
 (function initNotesPanel(){
