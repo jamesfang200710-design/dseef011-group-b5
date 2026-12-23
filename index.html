@@ -1733,7 +1733,7 @@ function buildDots(){
   DOTS.forEach(d=>{
     const c=el('circle',{cx:L,cy:Y(ROWS.indexOf(d.i)),r:8,fill:C[d.c],stroke:'#fff','stroke-width':2});
     c.dataset.cx=X(d.v); c.dataset.label=d.c+' · '+d.i+' · '+d.v.toFixed(1)+' robots per 10,000';
-    c.addEventListener('mouseenter',e=>showTip(d.c+' · '+d.i, d.v.toFixed(1)+'  robots / 10,000'));
+    c.addEventListener('mouseenter',e=>showTip(d.c+' · '+d.i, '<span style=\"color:#FFD36E\">'+d.v.toFixed(1)+'</span>  robots / 10,000'));
     c.addEventListener('mouseleave',hideTip);
     g.appendChild(c);
   });
@@ -2065,9 +2065,9 @@ function buildCoef(m){
       cap1.setAttribute('stroke','#C69A2E'); cap2.setAttribute('stroke','#C69A2E');
       dot.setAttribute('r','8.4'); lab.setAttribute('fill','#FFD36E');
       showTip(r[0]+' · Model '+m,
-        '<span style="color:#FFD36E">B</span> = '+r[1].toFixed(3)+
-        '<br><span style="color:#7FE6D7">95% CI</span>  ['+r[2].toFixed(3)+', '+r[3].toFixed(3)+']'+
-        '<br><span style="color:#FFA9BE">p</span>  '+r[4]);
+        '<span style="color:#FFD36E">B = '+r[1].toFixed(3)+'</span>'+
+        '<br><span style="color:#7FE6D7">95% CI = ['+r[2].toFixed(3)+', '+r[3].toFixed(3)+']</span>'+
+        '<br><span style="color:#FFA9BE">p = '+r[4]+'</span>');
     };
     const rowOut=()=>{
       line.setAttribute('stroke','#8FA3B8'); line.setAttribute('stroke-width','3');
@@ -2253,7 +2253,7 @@ function buildStrip(){
     const nm=el('text',{x:L-14,y:y+4,'text-anchor':'end','font-size':12.2,fill:i<2?'#8a6d1f':'#33475E','font-weight':i<2?700:400}); nm.textContent=d[0]; svg.appendChild(nm);
     const c=el('circle',{cx:L,cy:y,r:5.6,fill:i<2?'#BF9B30':'#0B3359',stroke:'#fff','stroke-width':1.8});
     c.dataset.cx=X(d[1]); c.dataset.start=L;
-    c.addEventListener('mouseenter',()=>showTip(d[0],d[1]+'  robots / 10,000'));
+    c.addEventListener('mouseenter',()=>showTip(d[0],'<span style=\"color:#FFD36E\">'+d[1].toLocaleString()+'</span>  robots / 10,000'));
     c.addEventListener('mouseleave',hideTip);
     svg.appendChild(c);
     const vv=el('text',{x:742,y:y+4,'text-anchor':'end','font-size':11.5,fill:i<2?'#8a6d1f':'#6B7C93','font-weight':i<2?700:400}); vv.textContent=d[1].toLocaleString(); svg.appendChild(vv);
