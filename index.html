@@ -899,7 +899,7 @@ body.theme-clear .slide[data-i="4"] .rq-ev b{font-size:26px;line-height:1.05;let
   <p class="title-tagline" style="font-family:Georgia,serif;font-style:italic;color:#E9C877;font-size:52px;line-height:1.1;font-weight:700;margin:0 0 18px">Which Industries Lead and Why</p>
   <div class="rule"></div>
   <p class="sub">Why the industry pattern of robot adoption differs across economies</p>
-  <p class="members">Yizhou FANG · Kyenor HO · Jiaxue TONG · Geng CHEN · Cihang ZHANG · Yash · Kan Ho TSANG · Qijun YIN</p>
+  <p class="members">Yizhou FANG · Kyenor HO · Jiaxue TONG · Geng CHEN<br>Cihang ZHANG · Yash · Kan Ho TSANG · Qijun YIN</p>
   <div class="ticker"><div class="track"><span><b>603,307</b> new robots in 2025</span><span><b>62–1,220</b> density range</span><span><b>2.3–9.1×</b> vehicle lead</span><span><b>27</b> country–industry cells</span><span><b>20</b> economies</span><span><b>23</b> sources reviewed</span><span><b>603,307</b> new robots in 2025</span><span><b>62–1,220</b> density range</span><span><b>2.3–9.1×</b> vehicle lead</span><span><b>27</b> country–industry cells</span><span><b>20</b> economies</span><span><b>23</b> sources reviewed</span></div></div>
   <div class="foot"><span>DSEEF011 · Group B5</span><span>Presenter: Qijun YIN</span></div>
 </section>
@@ -1200,7 +1200,7 @@ body.theme-clear .slide[data-i="4"] .rq-ev b{font-size:26px;line-height:1.05;let
   <p class="title-tagline" style="font-family:Georgia,serif;font-style:italic;color:#E9C877;font-size:50px;line-height:1.1;font-weight:700;margin:0 0 18px">Questions and discussion</p>
   <div class="rule"></div>
   <p class="sub">Robot adoption across industries: which industries lead, and why?</p>
-  <p class="members">Yizhou FANG · Kyenor HO · Jiaxue TONG · Geng CHEN · Cihang ZHANG · Yash · Kan Ho TSANG · Qijun YIN</p>
+  <p class="members">Yizhou FANG · Kyenor HO · Jiaxue TONG · Geng CHEN<br>Cihang ZHANG · Yash · Kan Ho TSANG · Qijun YIN</p>
 <div class="foot"><span>DSEEF011 · Group B5</span><span>Presenter: Yizhou FANG</span></div>
 </section>
 <section class="slide" data-i="17">
@@ -2589,6 +2589,14 @@ show(isFinite(h)&&h>0?h-1:0);
 #notesPanel #npNotes{font-size:15px;line-height:1.55;white-space:pre-wrap;color:#E8F0FA}
 #notesPanel #npNext{margin-top:18px;padding-top:14px;border-top:1px solid rgba(255,255,255,.12);font-size:13px;line-height:1.5;color:#B7C8DB;white-space:pre-wrap}
 #notesPanel #npNext b{display:block;color:#FFD36E;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+
+/* Keep member names clear of the orbiting robot/HUD and automation arm */
+body.theme-clear .slide.title-slide .members{
+  position:relative;z-index:40;display:inline-block;max-width:820px;
+  margin-top:26px;line-height:1.45;padding:8px 14px;
+  background:rgba(4,16,32,.82);border-radius:12px;
+  box-shadow:0 8px 24px rgba(0,0,0,.28);color:#E7F0FA;
+}
 </style>
 <script>
 (function initNotesPanel(){
