@@ -1714,7 +1714,7 @@ function openNotes(){
   if(window.toggleNotesPanel) window.toggleNotesPanel();
 }
 /* ---------- slide 8: interactive dot plot ---------- */
-const C={'France':'#4472C4','Italy':'#ED7D31','Spain':'#70AD47','Germany':'#A569BD','UK':'#E6B400','USA':'#00A0DC','China':'#C00000'};
+const C={'France':'#2563EB','Italy':'#F97316','Spain':'#16A34A','Germany':'#9333EA','UK':'#C99700','USA':'#0891B2','China':'#DC2626'};
 const ROWS=['Automotive','Electrical / electronics','Metal and machinery','Plastics and chemicals','Food and beverage','All manufacturing'];
 function buildDots(){
   const svg=document.getElementById('chart8');
@@ -1753,11 +1753,11 @@ function buildDots(){
   DOTS.forEach(d=>{
     const c=el('circle',{cx:L,cy:Y(ROWS.indexOf(d.i)),r:8,fill:C[d.c],stroke:'#fff','stroke-width':2});
     c.dataset.cx=X(d.v); c.dataset.label=d.c+' · '+d.i+' · '+d.v.toFixed(1)+' robots per 10,000';
-    c.addEventListener('mouseenter',e=>showTip(d.c+' · '+d.i, '<span style=\"color:#FFD36E\">'+d.v.toFixed(1)+'</span>  robots / 10,000'));
+    c.addEventListener('mouseenter',e=>showTip('<span style=\"color:'+C[d.c]+'\">'+d.c+'</span> · '+d.i, '<span style=\"color:#FFD36E\">'+d.v.toFixed(1)+'</span>  robots / 10,000'));
     c.addEventListener('mouseleave',hideTip);
     g.appendChild(c);
   });
-  const leg=document.getElementById('legend8'); if(leg){leg.innerHTML=''; Object.keys(C).forEach(k=>{ const sp=document.createElement('span'); sp.innerHTML='<span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:'+C[k]+';margin-right:5px"></span>'+k; leg.appendChild(sp); }); const ms=document.createElement('span'); ms.innerHTML='<span style="display:inline-block;width:4px;height:14px;border-radius:2px;background:#B58A2A;margin:0 5px 0 4px;vertical-align:middle"></span>Median'; leg.appendChild(ms); }
+  const leg=document.getElementById('legend8'); if(leg){leg.innerHTML=''; Object.keys(C).forEach(k=>{ const sp=document.createElement('span'); sp.innerHTML='<span style="display:inline-block;width:13px;height:13px;border-radius:50%;background:'+C[k]+';margin-right:5px"></span><span style="color:'+C[k]+';font-weight:700">'+k+'</span>'; leg.appendChild(sp); }); const ms=document.createElement('span'); ms.innerHTML='<span style="display:inline-block;width:4px;height:14px;border-radius:2px;background:#B58A2A;margin:0 5px 0 4px;vertical-align:middle"></span>Median'; leg.appendChild(ms); }
 }
 function showTip(a,b){const t=document.getElementById('tip'); t.innerHTML='<b>'+a+'</b><br>'+b; t.style.display='block';}
 function hideTip(){document.getElementById('tip').style.display='none';}
